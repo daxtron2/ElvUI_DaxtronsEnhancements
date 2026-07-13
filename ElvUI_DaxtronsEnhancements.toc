@@ -1,0 +1,9 @@
+## Interface: 30300
+## Author: Daxtron
+## Version: 1.00
+## Title: ElvUI Daxtron's Enhancements
+## Notes: Personal enhancements and fixes for ElvUI on Ascension.
+## RequiredDeps: ElvUI
+
+core.lua
+movers.lua
